@@ -10,7 +10,7 @@ window.CONFIG = {
 
   // Full web address of the live site (used for the QR poster).
   // Example: "https://yourname.github.io/swap-and-stitch/"
-  siteUrl: "",
+  siteUrl: "https://meganikz.github.io/swap-and-stitch/",
 
   // Google Form links (the normal "Send" link of each form)
   forms: {
