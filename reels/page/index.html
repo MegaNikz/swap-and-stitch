@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tournament Reel Download</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,500;0,700;0,900;1,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hype but simple; one job: get the reel onto the phone
+   IDEA: a card sleeve / deck box holding the reel
+   PICTURE: the reel itself, playing, phone-shaped
+   COLOUR and TYPE: Vanguard purple, Ultraman red, deep night ground; Inter Black Italic
+   LAYOUT: one column, video then big save buttons then steps */
+:root{color-scheme:dark;--bg:#0c0b1d;--card:#17152e;--ink:#f4f3ff;--mute:#b5b2d6;--pur:#8b3ff0;--red:#e5193a;--line:#2c2950}
+:root[data-theme=light]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:520px;margin:0 auto;padding:24px 16px 48px}
+h1{font:italic 900 clamp(32px,9vw,44px)/1.05 Inter,system-ui,sans-serif;margin:4px 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 20px}
+.phone{position:relative;border-radius:28px;padding:10px;background:linear-gradient(160deg,var(--pur),var(--red));box-shadow:0 20px 60px -20px #8b3ff099}
+video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:#000;object-fit:cover}
+.btns{display:grid;gap:12px;margin:22px 0 8px}
+button{font:700 18px/1.2 Inter,system-ui,sans-serif;color:#fff;border:0;border-radius:16px;min-height:60px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;text-align:left}
+button small{display:block;font-weight:500;font-size:14px;opacity:.85;margin-top:3px}
+button .sz{font-size:14px;font-weight:500;opacity:.85;white-space:nowrap}
+#b1{background:var(--pur)}#b2{background:var(--red)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button[disabled]{opacity:.6;cursor:progress}
+#msg{min-height:24px;font-size:15px;color:var(--mute);margin:6px 2px 0}
+#msg.ok{color:#7ef0b0}#msg.err{color:#ff9aa8}
+.tabs{display:flex;gap:8px;margin:0 0 12px}
+.tabs button{min-height:44px;font-size:15px;padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);justify-content:center}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+section.help{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 8px}
+section.help h2{font-size:19px;margin:0 0 10px}
+ol{padding-left:22px;margin:0 0 12px}li{margin:6px 0}
+b{color:#fff}
+.note{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){video{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Tournament Day Reel</h1>
+<p class="sub">04.12.2026 · 4 Vanguard + 5 Ultraman players · 25 sec, 9:16</p>
+
+<div class="tabs" role="tablist">
+  <button id="t1" role="tab" aria-selected="true">With music</button>
+  <button id="t2" role="tab" aria-selected="false">No music</button>
+</div>
+<div class="phone"><video id="v" src="reel.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+
+<div class="btns" id="btns">
+  <button id="b1"><span>Save to phone<small>With music</small></span><span class="sz">11 MB</span></button>
+  <button id="b2"><span>Save to phone<small>No music, add your own sound in IG/TikTok</small></span><span class="sz">10 MB</span></button>
+</div>
+<p id="msg" role="status"></p>
+
+<section class="help">
+  <h2>How to save it</h2>
+  <ol>
+    <li>Tap <b>Save to phone</b> on the version you want, then confirm.</li>
+    <li><b>iPhone:</b> a share sheet opens. Tap <b>Save Video</b> and it goes to Photos.</li>
+    <li><b>Android:</b> it saves to <b>Downloads</b>. Open it in Files or Gallery.</li>
+    <li>Open Instagram or TikTok, tap <b>+</b> and pick the video from your gallery.</li>
+  </ol>
+  <p class="note" id="alt">If the button doesn't work, play the video, open it fullscreen and long-press it (or use ⋮ → Download), or open this page in your phone's browser.</p>
+</section>
+</main>
+<script>
+{
+  const files = {
+    b1: {src: "reel.mp4", name: "tournament-reel-2026-12-04.mp4"},
+    b2: {src: "reel-no-music.mp4", name: "tournament-reel-2026-12-04-no-music.mp4"}
+  };
+  const v = document.getElementById("v"), msg = document.getElementById("msg");
+  const say = (t, c) => { msg.textContent = t; msg.className = c || ""; };
+  const tab = (id, src) => {
+    for (const t of ["t1","t2"]) document.getElementById(t).setAttribute("aria-selected", String(t === id));
+    v.src = src; v.load();
+  };
+  document.getElementById("t1").addEventListener("click", () => tab("t1", "reel.mp4"));
+  document.getElementById("t2").addEventListener("click", () => tab("t2", "reel-no-music.mp4"));
+
+  const cache = {};
+  const load = (src) => cache[src] || (cache[src] = fetch(src).then(r => { if (!r.ok) throw new Error("load"); return r.blob(); }));
+  // warm the main file so the tap → save is quick
+  load("reel.mp4").catch(() => {});
+
+  let dl = null;
+  const ready = (window.claude && window.claude.use) ? window.claude.use("downloads").then(d => (dl = d)).catch(() => null) : Promise.resolve(null);
+
+  const go = async (id) => {
+    const f = files[id], btn = document.getElementById(id);
+    btn.disabled = true; say("Preparing video…");
+    try {
+      await ready;
+      if (!dl) { say("Saving isn't available in this view. Use the tip below, or open this page in your browser.", "err"); return; }
+      const blob = await load(f.src);
+      say("Confirm the save on your screen…");
+      await dl.save({filename: f.name, data: blob});
+      say("Saved! On iPhone, choose “Save Video” to put it in Photos.", "ok");
+    } catch (e) {
+      const c = e && e.code;
+      if (c === "declined") say("Save cancelled. Tap again whenever you're ready.");
+      else if (c === "rate_limited") say("One moment, then tap again.");
+      else if (c === "host_unavailable") say("This app can't save files. Open this page in your phone's browser instead.", "err");
+      else say("Couldn't save here. Try the tip below, or open this page in your browser.", "err");
+    } finally { btn.disabled = false; }
+  };
+  document.getElementById("b1").addEventListener("click", () => go("b1"));
+  document.getElementById("b2").addEventListener("click", () => go("b2"));
+}
+</script>
+</body>
+</html>
