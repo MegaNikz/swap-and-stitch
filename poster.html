@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swap &amp; Stitch</title>
+  <meta name="description" content="Swap &amp; Stitch: rak tukar pakaian preloved komuniti – pakai, baiki, upcycle. A community preloved clothes swap rack.">
+  <meta name="theme-color" content="#a63f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="poster" data-title="title.poster">
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="no-print btn-row">
+      <button type="button" id="print-btn" class="btn"><span aria-hidden="true">🖨️</span> <span data-i18n="ps.print"></span></button>
+    </div>
+    <p id="no-url" class="msg warn no-print" data-i18n="ps.noUrl" hidden></p>
+
+    <article class="poster">
+      <div class="big-logo" aria-hidden="true" style="font-size:2.5rem">🧵👕♻️</div>
+      <h1>Swap &amp; Stitch</h1>
+      <p class="tagline" data-i18n="home.tagline"></p>
+
+      <div id="qr" class="qr"></div>
+      <p><strong data-i18n="ps.scan"></strong></p>
+      <p class="poster-url" id="poster-url"></p>
+
+      <div class="lanes">
+      <ul class="grid grid-3">
+        <li class="card lane wear"><span class="icon" aria-hidden="true">👕</span><h3 data-i18n="lane.wear.title"></h3><p data-i18n="lane.wear.text"></p></li>
+        <li class="card lane repair"><span class="icon" aria-hidden="true">🪡</span><h3 data-i18n="lane.repair.title"></h3><p data-i18n="lane.repair.text"></p></li>
+        <li class="card lane upcycle"><span class="icon" aria-hidden="true">👜</span><h3 data-i18n="lane.upcycle.title"></h3><p data-i18n="lane.upcycle.text"></p></li>
+      </ul>
+      </div>
+
+      <h2 data-i18n="ps.rulesTitle"></h2>
+      <ol>
+        <li data-i18n="ps.rule1"></li>
+        <li data-i18n="ps.rule2"></li>
+        <li data-i18n="ps.rule3"></li>
+      </ol>
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Settings, text and sample data first, then the main script -->
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="sample-data.js"></script>
+  <script src="qrcode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

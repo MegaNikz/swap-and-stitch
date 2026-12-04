@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swap &amp; Stitch</title>
+  <meta name="description" content="Swap &amp; Stitch: rak tukar pakaian preloved komuniti – pakai, baiki, upcycle. A community preloved clothes swap rack.">
+  <meta name="theme-color" content="#a63f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="donate" data-title="title.donate">
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1 data-i18n="dn.title"></h1>
+    <p data-i18n="dn.intro"></p>
+
+    <div class="grid grid-2">
+      <div>
+        <a id="donate-link" class="btn big" href="#"><span aria-hidden="true">🎁</span> <span data-i18n="dn.donateBtn"></span></a>
+        <p id="donate-link-note" class="small" data-i18n="dn.formMissing" hidden></p>
+      </div>
+      <div id="request">
+        <a id="request-link" class="btn big secondary" href="#"><span aria-hidden="true">🙋</span> <span data-i18n="dn.requestBtn"></span></a>
+        <p id="request-link-note" class="small" data-i18n="dn.formMissing" hidden></p>
+      </div>
+    </div>
+
+    <section class="card rules-box">
+      <h2 data-i18n="dn.checkTitle" style="margin-top:0"></h2>
+      <ul class="checklist">
+        <li data-i18n="check.1"></li>
+        <li data-i18n="check.2"></li>
+        <li data-i18n="check.3"></li>
+        <li data-i18n="check.4"></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="board-title">
+      <h2 id="board-title" data-i18n="dn.boardTitle"></h2>
+      <p data-i18n="dn.boardIntro"></p>
+      <!-- Open requests from the "Requests" sheet (no names) -->
+      <div id="request-board" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Settings, text and sample data first, then the main script -->
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="sample-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

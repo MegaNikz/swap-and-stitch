@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swap &amp; Stitch</title>
+  <meta name="description" content="Swap &amp; Stitch: rak tukar pakaian preloved komuniti – pakai, baiki, upcycle. A community preloved clothes swap rack.">
+  <meta name="theme-color" content="#a63f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="credits" data-title="title.credits">
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1 data-i18n="cr.title"></h1>
+    <p data-i18n="cr.intro"></p>
+
+    <form id="credit-form" class="card" autocomplete="off" novalidate>
+      <label for="member-code" data-i18n="cr.label"></label>
+      <span class="hint" id="code-hint" data-i18n="cr.hint"></span>
+      <div class="input-row">
+        <input type="text" id="member-code" name="code" aria-describedby="code-hint" placeholder="SS-0123"
+               autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="12" required>
+        <button type="submit" class="btn" data-i18n="cr.btn"></button>
+      </div>
+    </form>
+
+    <!-- Result appears here. aria-live lets screen readers announce it. -->
+    <div id="credit-result" aria-live="polite"></div>
+
+    <p class="small"><span aria-hidden="true">🔒</span> <span data-i18n="cr.privacy"></span></p>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Settings, text and sample data first, then the main script -->
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="sample-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

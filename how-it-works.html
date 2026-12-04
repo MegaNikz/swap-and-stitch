@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swap &amp; Stitch</title>
+  <meta name="description" content="Swap &amp; Stitch: rak tukar pakaian preloved komuniti – pakai, baiki, upcycle. A community preloved clothes swap rack.">
+  <meta name="theme-color" content="#a63f2a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="how" data-title="title.how">
+  <div id="site-header"></div>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <h1 data-i18n="how.title"></h1>
+    <p data-i18n="how.intro"></p>
+
+    <ol class="grid grid-4 steps">
+      <li class="card step"><h3><span class="icon" aria-hidden="true">🧺</span><span data-i18n="step1.title"></span></h3><p data-i18n="step1.text"></p></li>
+      <li class="card step"><h3><span class="icon" aria-hidden="true">🗂️</span><span data-i18n="step2.title"></span></h3><p data-i18n="step2.text"></p></li>
+      <li class="card step"><h3><span class="icon" aria-hidden="true">⭐</span><span data-i18n="step3.title"></span></h3><p data-i18n="step3.text"></p></li>
+      <li class="card step"><h3><span class="icon" aria-hidden="true">🛍️</span><span data-i18n="step4.title"></span></h3><p data-i18n="step4.text"></p></li>
+    </ol>
+
+    <div class="grid grid-2">
+      <section>
+        <h2 data-i18n="how.earnTitle"></h2>
+        <!-- Filled from config.js (credits) -->
+        <div id="credit-table"></div>
+      </section>
+      <section>
+        <h2 data-i18n="how.spendTitle"></h2>
+        <!-- Filled from config.js (products) -->
+        <div id="spend-table"></div>
+      </section>
+    </div>
+    <p class="small" data-i18n="how.rulesNote"></p>
+
+    <section class="card rules-box">
+      <h2 data-i18n="how.clothingTitle" style="margin-top:0"></h2>
+      <ul>
+        <li data-i18n="cloth.1"></li>
+        <li data-i18n="cloth.2"></li>
+        <li data-i18n="cloth.3"></li>
+        <li data-i18n="cloth.4"></li>
+      </ul>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Settings, text and sample data first, then the main script -->
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="sample-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
