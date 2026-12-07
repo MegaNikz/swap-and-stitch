@@ -155,7 +155,7 @@ window.I18N = {
     "role.3": "Ketua baiki & upcycle",
     "role.4": "Ketua digital & data",
     "ab.partnerTitle": "Rakan komuniti",
-    "ab.partner": "[Nama rakan komuniti] – [lokasi], Shah Alam.",
+    "ab.partner": "MSU, Shah Alam.",
     "ab.contactTitle": "Hubungi",
     "ab.contact": "Jumpa kami di rak semasa waktu operasi: [hari & masa]. Tanya mana-mana ahli pasukan.",
 
@@ -319,7 +319,7 @@ window.I18N = {
     "role.3": "Repair & upcycle lead",
     "role.4": "Digital & data lead",
     "ab.partnerTitle": "Community partner",
-    "ab.partner": "[Community partner name] – [location], Shah Alam.",
+    "ab.partner": "MSU, Shah Alam.",
     "ab.contactTitle": "Contact",
     "ab.contact": "Find us at the rack during opening hours: [days & time]. Ask any team member.",
 
