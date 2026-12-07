@@ -157,7 +157,7 @@ window.I18N = {
     "ab.partnerTitle": "Rakan komuniti",
     "ab.partner": "MSU, Shah Alam.",
     "ab.contactTitle": "Hubungi",
-    "ab.contact": "Jumpa kami di rak semasa waktu operasi: [hari & masa]. Tanya mana-mana ahli pasukan.",
+    "ab.contact": "Jumpa kami di rak setiap Sabtu, 9 pagi – 12 tengah hari. Tanya mana-mana ahli pasukan.",
 
     // ---- Poster ----
     "title.poster": "Poster QR – Swap & Stitch",
@@ -321,7 +321,7 @@ window.I18N = {
     "ab.partnerTitle": "Community partner",
     "ab.partner": "MSU, Shah Alam.",
     "ab.contactTitle": "Contact",
-    "ab.contact": "Find us at the rack during opening hours: [days & time]. Ask any team member.",
+    "ab.contact": "Find us at the rack every Saturday, 9am – 12pm. Ask any team member.",
 
     // ---- Poster ----
     "title.poster": "QR Poster – Swap & Stitch",
