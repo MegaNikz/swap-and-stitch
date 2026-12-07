@@ -20,9 +20,9 @@ window.CONFIG = {
 
   // Google Sheets "Publish to web" CSV links
   sheets: {
-    ledger: "",   // PLACEHOLDER: columns member_code,date,action,credits
-    requests: "", // PLACEHOLDER: columns date,item,size,status
-    impact: ""    // PLACEHOLDER: columns metric,value
+    ledger: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQgLPftw0skQ1w8yGUXUJsvteOqHjtpzQfRAl7AeETC7lQLmp9Za12TJLRIkWOir-v68Nk3j9Eaiqv0/pub?gid=1260946582&single=true&output=csv",   // columns member_code,date,action,credits
+    requests: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTd0chLkmlkOKtvyOcGBs6800JEwkB1gIbiAwvldxpSND77fBjkVl1Sdbvr9a-Vc7U110sQBMX0rOw2/pub?gid=392476188&single=true&output=csv", // columns date,item,size,status
+    impact: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQl_qeZXCSFfVxVkC4Yya-u_C1ExEz_qK42T7NNo2XFlfc2yE0MjEOHFLrBf5-dpHxre1hpLOr4E5nI/pub?gid=467790451&single=true&output=csv"    // columns metric,value
   },
 
   // Credit rules (PLACEHOLDER – to confirm with lecturer)
