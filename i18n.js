@@ -96,12 +96,12 @@ window.I18N = {
     "cr.title": "Semak kredit saya",
     "cr.intro": "Masukkan kod ahli anda untuk melihat baki kredit. Kami hanya guna kod, bukan nama.",
     "cr.label": "Kod ahli",
-    "cr.hint": "Contoh: SS-0123",
+    "cr.hint": "Contoh: SS-7K3Q",
     "cr.btn": "Semak",
     "cr.balance": "Baki kredit anda",
     "cr.recent": "5 aktiviti terkini",
     "cr.notFound": "Kod ini tidak dijumpai. Sila semak semula, atau tanya pasukan kami di rak.",
-    "cr.invalid": "Sila masukkan kod ahli seperti SS-0123.",
+    "cr.invalid": "Sila masukkan kod ahli seperti SS-7K3Q.",
     "cr.privacy": "Kod anda tidak disimpan. Anda hanya boleh lihat data untuk kod yang dimasukkan.",
 
     // ---- Donate / Request ----
@@ -260,12 +260,12 @@ window.I18N = {
     "cr.title": "Check my credits",
     "cr.intro": "Enter your member code to see your credit balance. We only use codes, never names.",
     "cr.label": "Member code",
-    "cr.hint": "Example: SS-0123",
+    "cr.hint": "Example: SS-7K3Q",
     "cr.btn": "Check",
     "cr.balance": "Your credit balance",
     "cr.recent": "Last 5 activities",
     "cr.notFound": "We could not find this code. Please check it again, or ask our team at the rack.",
-    "cr.invalid": "Please enter a member code like SS-0123.",
+    "cr.invalid": "Please enter a member code like SS-7K3Q.",
     "cr.privacy": "Your code is not saved. You can only see data for the code you enter.",
 
     // ---- Donate / Request ----

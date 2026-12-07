@@ -234,13 +234,13 @@
     function normalise(code) {
       code = code.toUpperCase().replace(/\s+/g, "");
       if (/^\d+$/.test(code)) code = "SS-" + code;          // "0123"  -> "SS-0123"
-      code = code.replace(/^([A-Z]{2})(\d)/, "$1-$2");       // "SS0123" -> "SS-0123"
+      if (/^SS[A-Z0-9]{3,8}$/.test(code)) code = "SS-" + code.slice(2); // "SS7K3Q" -> "SS-7K3Q"
       return code;
     }
 
     function show() {
       if (lastCode === null) return;
-      if (!/^[A-Z]{2}-\d{2,6}$/.test(lastCode)) {
+      if (!/^[A-Z]{2}-[A-Z0-9]{2,8}$/.test(lastCode)) { // letters and numbers, e.g. SS-7K3Q
         out.innerHTML = '<p class="msg warn">' + esc(t("cr.invalid")) + "</p>";
         return;
       }
