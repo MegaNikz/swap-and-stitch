@@ -12,10 +12,11 @@ window.CONFIG = {
   // Example: "https://yourname.github.io/swap-and-stitch/"
   siteUrl: "https://meganikz.github.io/swap-and-stitch/",
 
-  // Google Form links (the normal "Send" link of each form)
+  // Google Form links. Use the "viewform" link (Send → link), NOT the "edit" link.
   forms: {
-    donate: "",  // PLACEHOLDER: Donate form link
-    request: ""  // PLACEHOLDER: Request an item form link
+    donate: "https://docs.google.com/forms/d/1T2otRnpkEkw1Tb8CmLxjOPqjKIsbHJVHTOTiYDi9sTE/viewform",
+    request: "https://docs.google.com/forms/d/1aLmylMRKn450sy7Ed0ESWPlRqCJrKxzYXJPWqZ4rYu8/viewform",
+    feedback: "https://docs.google.com/forms/d/e/1FAIpQLSc94YiUjDamRcS7-9ynbtBJy55WmA2SBaZOpqrR38CbefShJg/viewform" // after-demo feedback form (shown in the footer)
   },
 
   // Google Sheets "Publish to web" CSV links

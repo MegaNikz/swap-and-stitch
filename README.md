@@ -112,8 +112,8 @@ Your team then copies approved requests into the **Requests** tab (item, size, s
 - **Colours:** top of `style.css` (`--brand`, `--wear`, …).
 - **Default language:** `defaultLang: "ms"` or `"en"` in `config.js`.
 
-**Changes not showing?** Each page loads its files with a version number, like `i18n.js?v=2`.
-After you edit a file, change `v=2` to `v=3` (and so on) in all 8 `.html` files so phones load the new copy.
+**Changes not showing?** Each page loads its files with a version number, like `i18n.js?v=3`.
+After you edit a file, raise that number by 1 (v=3 → v=4) in all 8 `.html` files so phones load the new copy.
 Otherwise browsers may show the old version for up to 10 minutes.
 
 Use a plain text editor (Notepad, VS Code, or edit directly on GitHub). Keep the quotes `"` and commas `,`.

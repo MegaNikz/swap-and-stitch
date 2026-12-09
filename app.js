@@ -122,6 +122,9 @@
         '<footer class="site-footer"><div class="wrap">' +
         '<p class="privacy"><span aria-hidden="true">🔒</span> <span data-i18n="footer.privacy"></span></p>' +
         '<p data-i18n="footer.noData"></p>' +
+        (CONFIG.forms && CONFIG.forms.feedback
+          ? '<p><a class="feedback-link" href="' + esc(CONFIG.forms.feedback) + '" target="_blank" rel="noopener"><span aria-hidden="true">💬</span> <span data-i18n="footer.feedback"></span></a></p>'
+          : "") +
         '<p data-i18n="footer.project"></p>' +
         "</div></footer>";
     }
